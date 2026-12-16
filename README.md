@@ -2,7 +2,7 @@
 
 <img src="web/public/logo.svg" width="84" alt="ARTEX logo" />
 
-# artex community continuation archive  ,, follow and star the latest updated repo https://github.com/BaaRai/ARTEX/fork
+ artex community continuation archive.  follow and star the latest updated repo https://github.com/BaaRai/ARTEX/fork
 
 **Autonomous penetration testing that keeps its receipts.**
 
